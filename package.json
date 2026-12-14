@@ -1,0 +1,9 @@
+{
+  "name": "shotgun-roulette-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ショットガン・ルーレットの対戦サーバー（追加ライブラリなし）",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
